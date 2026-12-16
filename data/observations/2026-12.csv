@@ -205,3 +205,7 @@ ts_utc,ts_lima,fecha_visita,nid_circuito,nid_ruta,circuito,ruta,ncupo,ncupo_actu
 2026-12-16T01:19:55+00:00,2026-12-15T20:19:55-05:00,2026-12-16,2,12,Circuito 2 - Circuito clásico,Ruta 2-B: Terraza Inferior,100,53,47
 2026-12-16T01:19:55+00:00,2026-12-15T20:19:55-05:00,2026-12-16,3,13,Circuito 3 - Machupicchu realeza,Ruta 3-A: Montaña Waynapicchu,50,25,25
 2026-12-16T01:19:55+00:00,2026-12-15T20:19:55-05:00,2026-12-16,3,14,Circuito 3 - Machupicchu realeza,Ruta 3-B: Realeza diseñada,100,96,4
+2026-12-16T04:39:57+00:00,2026-12-15T23:39:57-05:00,2026-12-16,1,8,Circuito 1 - Panorámico,Ruta 1-B: Terraza superior,100,99,1
+2026-12-16T04:39:57+00:00,2026-12-15T23:39:57-05:00,2026-12-16,2,11,Circuito 2 - Circuito clásico,Ruta 2-A: Clásico Diseñada,600,254,346
+2026-12-16T04:39:57+00:00,2026-12-15T23:39:57-05:00,2026-12-16,2,12,Circuito 2 - Circuito clásico,Ruta 2-B: Terraza Inferior,100,45,55
+2026-12-16T04:39:57+00:00,2026-12-15T23:39:57-05:00,2026-12-16,3,13,Circuito 3 - Machupicchu realeza,Ruta 3-A: Montaña Waynapicchu,50,23,27
